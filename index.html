@@ -1,0 +1,635 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>V2Tun｜订阅套餐与客户端使用说明</title><meta name="description" content="V2Tun 提供分层的订阅套餐与多平台客户端说明。本文按功能、价格和设备数量逐项列出差异，并说明安装与常见问题，供你在选择前自行核对。"><meta name="keywords" content="V2Tun,订阅套餐,客户端配置,使用说明,常见问题"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-90ac7dca97.dyikglv.cn/"><meta property="og:type" content="website"><meta property="og:title" content="V2Tun｜订阅套餐与客户端使用说明"><meta property="og:description" content="V2Tun 提供分层的订阅套餐与多平台客户端说明。本文按功能、价格和设备数量逐项列出差异，并说明安装与常见问题，供你在选择前自行核对。"><meta property="og:url" content="https://p-90ac7dca97.dyikglv.cn/"><meta property="og:site_name" content="V2Tun"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-90ac7dca97.dyikglv.cn/", "name": "V2Tun｜订阅套餐与客户端使用说明", "description": "V2Tun 提供分层的订阅套餐与多平台客户端说明。本文按功能、价格和设备数量逐项列出差异，并说明安装与常见问题，供你在选择前自行核对。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="bf940880f23202251735bf71:15c2d0d5b857169bc24cfa66efb7820c213f0b6b3c7eb5873a14f020b3ffdd32:1da40c46f3a7184ef98f"></head><body id="top"><style>
+:root{
+  --ink:#0b0b0c;
+  --ink-soft:#15161a;
+  --line:#26272c;
+  --text:#d8d9dd;
+  --muted:#8d8f96;
+  --green:#b6ff2e;
+  --green-dim:#8ec621;
+  --paper:#0e0f11;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--text);
+  font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.75;
+  letter-spacing:.01em;
+}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{color:#fff;line-height:1.3;margin:0}
+p{margin:0 0 1em}
+strong{color:#fff}
+
+/* ---------- top thin bar ---------- */
+.topbar{
+  border-bottom:1px solid var(--line);
+  background:var(--ink);
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.topbar-inner{
+  max-width:1120px;
+  margin:0 auto;
+  padding:0 24px;
+  height:44px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  font-size:13px;
+  letter-spacing:.06em;
+}
+.topbar .mark{
+  color:var(--green);
+  font-weight:700;
+  letter-spacing:.14em;
+}
+.topbar nav{display:flex;gap:20px}
+.topbar nav a{color:var(--muted);font-size:12.5px}
+.topbar nav a:hover{color:var(--green);text-decoration:none}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ---------- hero : long-form editorial opening ---------- */
+.hero{
+  padding:74px 0 62px;
+  border-bottom:1px solid var(--line);
+}
+.hero-eyebrow{
+  font-size:12px;
+  letter-spacing:.22em;
+  color:var(--green);
+  text-transform:uppercase;
+  margin-bottom:26px;
+}
+.hero h1{
+  font-size:clamp(34px,6.2vw,66px);
+  font-weight:800;
+  letter-spacing:-.02em;
+  max-width:16em;
+  margin-bottom:30px;
+}
+.hero-lede{
+  max-width:44em;
+  font-size:17px;
+  color:var(--text);
+}
+.hero-cols{
+  display:grid;
+  grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
+  gap:56px;
+  margin-top:12px;
+}
+.hero-aside{
+  border-left:2px solid var(--green);
+  padding-left:22px;
+  font-size:14.5px;
+  color:var(--muted);
+}
+.hero-aside dl{margin:0}
+.hero-aside dt{
+  color:#fff;
+  font-size:12px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  margin-top:18px;
+}
+.hero-aside dt:first-child{margin-top:0}
+.hero-aside dd{margin:4px 0 0;color:var(--text);font-size:14.5px}
+.byline{
+  margin-top:40px;
+  padding-top:18px;
+  border-top:1px solid var(--line);
+  font-size:12.5px;
+  color:var(--muted);
+  letter-spacing:.05em;
+}
+
+/* ---------- generic section ---------- */
+section{padding:70px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.sec-label{
+  font-size:12px;
+  letter-spacing:.22em;
+  color:var(--green);
+  text-transform:uppercase;
+  margin-bottom:16px;
+}
+.sec-title{
+  font-size:clamp(24px,3.4vw,34px);
+  font-weight:700;
+  letter-spacing:-.01em;
+  margin-bottom:14px;
+}
+.sec-note{
+  color:var(--muted);
+  max-width:46em;
+  font-size:15px;
+}
+
+/* ---------- how-to read (spacing only cards) ---------- */
+.read-list{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:0;
+}
+.read-item{
+  padding:0 34px;
+  border-left:1px solid var(--line);
+}
+.read-item:first-child{border-left:0;padding-left:0}
+.read-item .idx{
+  font-size:12px;
+  letter-spacing:.2em;
+  color:var(--green);
+  display:block;
+  margin-bottom:12px;
+}
+.read-item h3{font-size:17px;margin-bottom:8px}
+.read-item p{font-size:14.5px;color:var(--muted);margin:0}
+
+/* ---------- plans comparison table ---------- */
+.table-scroll{margin-top:38px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.plans{
+  width:100%;
+  min-width:760px;
+  border-collapse:collapse;
+  font-size:14.5px;
+}
+table.plans caption{
+  text-align:left;
+  color:var(--muted);
+  font-size:13px;
+  padding-bottom:14px;
+}
+table.plans th,table.plans td{
+  text-align:left;
+  padding:16px 18px;
+  border-bottom:1px solid var(--line);
+  vertical-align:top;
+}
+table.plans thead th{
+  font-size:12.5px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--muted);
+  border-bottom:1px solid #35363c;
+  font-weight:600;
+}
+table.plans thead th.col-name{color:#fff}
+table.plans tbody th{
+  font-weight:600;
+  color:var(--muted);
+  font-size:13.5px;
+  letter-spacing:.02em;
+  width:150px;
+}
+table.plans .plan-name{
+  color:#fff;
+  font-size:17px;
+  font-weight:700;
+  letter-spacing:.01em;
+}
+table.plans .plan-price{
+  color:var(--green);
+  font-size:15px;
+  font-weight:700;
+  display:block;
+  margin-top:4px;
+}
+table.plans .plan-annual{
+  display:block;
+  color:var(--muted);
+  font-size:12.5px;
+  margin-top:2px;
+}
+table.plans .tag{
+  display:inline-block;
+  font-size:11px;
+  letter-spacing:.12em;
+  color:var(--ink);
+  background:var(--green);
+  padding:2px 7px;
+  margin-left:8px;
+  vertical-align:2px;
+  font-weight:700;
+}
+table.plans td.val{color:var(--text)}
+table.plans td.no{color:var(--muted)}
+.table-foot{
+  margin-top:18px;
+  font-size:12.5px;
+  color:var(--muted);
+}
+
+/* ---------- clients ---------- */
+.client-grid{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0;
+}
+.client-item{
+  padding:26px 34px 26px 0;
+  border-top:1px solid var(--line);
+}
+.client-item:nth-child(even){
+  padding-left:34px;
+  padding-right:0;
+  border-left:1px solid var(--line);
+}
+.client-item h3{
+  font-size:17px;
+  margin-bottom:8px;
+}
+.client-item .plat{
+  font-size:12px;
+  letter-spacing:.16em;
+  color:var(--green);
+  text-transform:uppercase;
+  display:block;
+  margin-bottom:10px;
+}
+.client-item p{font-size:14.5px;color:var(--muted);margin:0 0 10px}
+.client-item .path{
+  font-family:ui-monospace,Menlo,Consolas,monospace;
+  font-size:13px;
+  color:var(--text);
+  word-break:break-all;
+}
+
+/* ---------- faq : two-column Q&A ---------- */
+.faq-grid{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:60px;
+}
+.faq-item{
+  padding:24px 0;
+  border-top:1px solid var(--line);
+}
+.faq-item h3{
+  font-size:16px;
+  margin-bottom:10px;
+}
+.faq-item h3::before{
+  content:"Q";
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.12em;
+  margin-right:10px;
+  vertical-align:2px;
+}
+.faq-item p{
+  font-size:14.5px;
+  color:var(--muted);
+  margin:0;
+  padding-left:24px;
+}
+
+/* ---------- notice ---------- */
+.notice{
+  margin-top:44px;
+  border-left:2px solid var(--green);
+  padding:4px 0 4px 20px;
+  font-size:14px;
+  color:var(--muted);
+  max-width:52em;
+}
+
+footer{
+  border-top:1px solid var(--line);
+  padding:34px 0 54px;
+  font-size:12.5px;
+  color:var(--muted);
+}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--green)}
+
+@media (max-width:820px){
+  .hero-cols{grid-template-columns:1fr;gap:34px}
+  .read-list{grid-template-columns:1fr}
+  .read-item{border-left:0;padding:22px 0 0;border-top:1px solid var(--line)}
+  .read-item:first-child{padding-top:0;border-top:0}
+  .client-grid{grid-template-columns:1fr}
+  .client-item:nth-child(even){padding-left:0;border-left:0}
+  .faq-grid{grid-template-columns:1fr;column-gap:0}
+  .topbar nav{gap:14px}
+  .topbar nav a:nth-child(n+4){display:none}
+  section{padding:52px 0}
+  .hero{padding:52px 0 46px}
+}
+</style><header class="topbar">
+  <div class="topbar-inner">
+    <span class="mark">V2TUN</span>
+    <nav>
+      <a href="#read">阅读方式</a>
+      <a href="#plans">套餐对比</a>
+      <a href="#clients">客户端</a>
+      <a href="#faq">常见问题</a>
+      <a href="#notice">使用须知</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="hero-eyebrow">订阅说明 · 版本 2024</p>
+      <h1>V2Tun：在选购订阅之前，先把三张表格看清楚</h1>
+
+      <div class="hero-cols">
+        <div>
+          <p class="hero-lede">
+            大多数关于订阅服务的困惑，并不来自技术本身，而来自信息不对称。同一家服务商会把套餐写成三种不同的语气，把设备数量藏在二级页面，把计费周期写在页脚。于是你买完之后才发现，自己需要的那个数字一开始就没出现过。
+          </p>
+          <p class="hero-lede">
+            这一页试图把 V2Tun 的订阅信息按同一种格式摊开：价格与计费周期放在一起，设备数量与流量额度并排，客户端支持按平台逐条列出。我们不承诺任何未经验证的性能指标，也不引用任何用户评价。以下是你可以自行核对的内容。
+          </p>
+          <p class="hero-lede">
+            如果你只是想确认某一件小事——比如笔记本和手机能不能同时在线，或者年付比月付便宜多少——可以直接跳到对应章节。三个套餐的横向对比表在页面中部，客户端说明在其后，常见问题在末尾以双栏形式排列。
+          </p>
+        </div>
+
+        <aside class="hero-aside">
+          <dl>
+            <dt>本文包含</dt>
+            <dd>三档订阅的功能与价格对照</dd>
+            <dt>适用平台</dt>
+            <dd>桌面端、移动端与路由器场景</dd>
+            <dt>计费单位</dt>
+            <dd>月付与年付两种周期</dd>
+            <dt>信息来源</dt>
+            <dd>官方公布的套餐结构与客户端说明</dd>
+            <dt>更新方式</dt>
+            <dd>价格或权益变动后，本页表格同步调整</dd>
+          </dl>
+        </aside>
+      </div>
+
+      <p class="byline">阅读时间约 7 分钟 · 建议按顺序浏览，或使用顶部导航直接跳转到套餐对比表</p>
+    </div>
+  </section>
+
+  
+  <section id="read">
+    <div class="wrap">
+      <p class="sec-label">阅读方式</p>
+      <h2 class="sec-title">先确认需求，再对照表格</h2>
+      <p class="sec-note">套餐之间的差别集中在三个变量上：每月流量额度、可同时在线的设备数量、以及线路类型。价格差异基本由这三项决定，额外的服务承诺属于附赠项。</p>
+
+      <div class="read-list">
+        <article class="read-item">
+          <span class="idx">01</span>
+          <h3>数一下你有几台设备</h3>
+          <p>手机、笔记本、平板、电视盒子各自算一台。若你习惯让路由器承担全部流量，需要按路由器后面的实际终端数量评估，而不是按路由器本身算一台。</p>
+        </article>
+        <article class="read-item">
+          <span class="idx">02</span>
+          <h3>估算每月的流量上限</h3>
+          <p>纯文字浏览和即时通讯消耗极低，高清视频与云盘同步是主要变量。若你每月长时间观看高清内容，基础档的额度通常会在中旬触顶。</p>
+        </article>
+        <article class="read-item">
+          <span class="idx">03</span>
+          <h3>看线路类型是否匹配用途</h3>
+          <p>普通线路适合日常浏览；对延迟敏感的使用场景，需要确认套餐是否包含专线类节点。表格中的“线路类型”一行可直接对照。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="plans">
+    <div class="wrap">
+      <p class="sec-label">套餐对比</p>
+      <h2 class="sec-title">三档订阅，逐行对照</h2>
+      <p class="sec-note">下表按同一组维度逐行列出三档订阅。所有价格均为官方公布口径，年付价格独立成行，不与月付价格做折算，以免造成误解。</p>
+
+      <div class="table-scroll">
+        <table class="plans">
+          V2Tun 订阅套餐对照表 · 货币单位：人民币
+          <thead>
+            <tr>
+              <th>对照维度</th>
+              <th class="col-name">
+                基础版
+                <span class="plan-price">¥15 / 月</span>
+                <span class="plan-annual">年付 ¥150 / 年</span>
+              </th>
+              <th class="col-name">
+                旗舰版
+                <span class="tag">推荐</span>
+                <span class="plan-price">¥35 / 月</span>
+                <span class="plan-annual">年付 ¥350 / 年</span>
+              </th>
+              <th class="col-name">
+                团队版
+                <span class="plan-price">¥85 / 月</span>
+                <span class="plan-annual">年付 ¥850 / 年</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>每月流量</th>
+              <td class="val">100 GB</td>
+              <td class="val">300 GB</td>
+              <td class="val">1000 GB</td>
+            </tr>
+            <tr>
+              <th>同时在线设备</th>
+              <td class="val">3 台</td>
+              <td class="val">5 台</td>
+              <td class="val">20 台</td>
+            </tr>
+            <tr>
+              <th>线路类型</th>
+              <td class="val">普通线路节点池</td>
+              <td class="val">含专线类节点</td>
+              <td class="val">高带宽节点</td>
+            </tr>
+            <tr>
+              <th>流媒体解锁</th>
+              <td class="val">基础范围</td>
+              <td class="val">原生范围</td>
+              <td class="val">原生范围</td>
+            </tr>
+            <tr>
+              <th>路由定制</th>
+              <td class="no">不含</td>
+              <td class="no">不含</td>
+              <td class="val">支持定制</td>
+            </tr>
+            <tr>
+              <th>工单响应</th>
+              <td class="val">标准队列</td>
+              <td class="val">优先队列</td>
+              <td class="val">专属对接人</td>
+            </tr>
+            <tr>
+              <th>适合场景</th>
+              <td class="val">单人日常浏览与轻量视频</td>
+              <td class="val">个人多设备，含延迟敏感用途</td>
+              <td class="val">小团队共用或家庭多终端</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="table-foot">说明：流量额度按自然月重置；年付为一次性结算一个完整年度，折算后约为月付的十个月价格。表中未列出的项目，视为该档位不包含。</p>
+    </div>
+  </section>
+
+  
+  <section id="clients">
+    <div class="wrap">
+      <p class="sec-label">客户端</p>
+      <h2 class="sec-title">按平台选择对应的客户端</h2>
+      <p class="sec-note">订阅生效后，需要在设备上配置一个客户端才能使用。以下按平台说明各自适用的客户端类型与配置方式，具体下载地址以官方公布为准。</p>
+
+      <div class="client-grid">
+        <article class="client-item">
+          <span class="plat">Windows</span>
+          <h3>桌面客户端</h3>
+          <p>适用于 Windows 10 及以上版本。安装后从订阅页复制配置链接，粘贴到客户端的订阅导入栏，保存后刷新节点列表即可。</p>
+          <p class="path">导入路径：订阅 → 添加订阅 → 粘贴链接 → 更新</p>
+        </article>
+
+        <article class="client-item">
+          <span class="plat">macOS</span>
+          <h3>桌面客户端</h3>
+          <p>提供与 Windows 版一致的导入流程。若使用 Apple 芯片机型，请确认所选客户端已提供对应架构的版本。</p>
+          <p class="path">导入路径：配置 → 从剪贴板导入 → 选择节点</p>
+        </article>
+
+        <article class="client-item">
+          <span class="plat">Android</span>
+          <h3>移动客户端</h3>
+          <p>通过订阅链接导入即可，无需手动逐条添加节点。建议在系统设置中关闭该应用的电池优化，以免后台连接被中断。</p>
+          <p class="path">导入路径：订阅设置 → 添加 → 粘贴链接</p>
+        </article>
+
+        <article class="client-item">
+          <span class="plat">iOS / iPadOS</span>
+          <h3>移动客户端</h3>
+          <p>部分客户端需要使用对应地区的商店账号获取。导入方式同样是粘贴订阅链接，配置完成后在系统设置中授权即可。</p>
+          <p class="path">导入路径：添加配置 → 从链接导入</p>
+        </article>
+
+        <article class="client-item">
+          <span class="plat">路由器</span>
+          <h3>网关级配置</h3>
+          <p>若希望整网设备共用一份订阅，可在支持插件扩展的路由器固件上进行配置。此方式下所有终端共享同一份设备配额。</p>
+          <p class="path">导入路径：插件面板 → 订阅管理 → 粘贴链接</p>
+        </article>
+
+        <article class="client-item">
+          <span class="plat">通用规则</span>
+          <h3>三条注意事项</h3>
+          <p>第一，同一份订阅链接可用于你名下的全部设备，但同时在线数量受套餐限制。第二，更换客户端后需重新导入。第三，订阅链接属于凭据，不应转发给他人。</p>
+          <p class="path">配额统计以同时建立的连接数为准</p>
+        </article>
+      </div>
+
+      <p class="notice">客户端本身由第三方或官方分别维护，功能与界面会随版本更新变化。本页仅说明导入流程，不提供下载地址；请以官方渠道公布的信息为准，避免从非官方来源获取安装包。</p>
+    </div>
+  </section>
+
+  
+  <section id="faq">
+    <div class="wrap">
+      <p class="sec-label">常见问答</p>
+      <h2 class="sec-title">常见问题</h2>
+      <p class="sec-note">以下问题按出现频率排列，覆盖计费、设备数量、套餐切换与配置这几类。若你的问题不在其中，可先在对照表中寻找对应维度。</p>
+
+      <div class="faq-grid">
+        <article class="faq-item">
+          <h3>年付比月付便宜多少，怎么算的？</h3>
+          <p>以旗舰版为例，月付 ¥35，年付 ¥350，相当于按十个月收费、使用十二个月。三档的年付价格都是同一比例，不存在只有高档位才划算的情况。若你不确定会使用多久，先按月付开始，后续再切换也不会损失已付费用。</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>同时在线设备数量是怎么统计的？</h3>
+          <p>统计的是同一时间建立连接的设备数量，而不是你注册过的设备总数。你可以把订阅配置在五台设备上，只要同一时刻不超过套餐上限即可。超出后，最先连接的设备通常会被断开，而不是全部失效。</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>流量额度用完之后会发生什么？</h3>
+          <p>当月额度耗尽后，连接会停止，直到下一个计费周期重置。系统不会自动为你升级套餐，也不会产生额外扣费。若你经常在月中触顶，说明所选的档位与你的实际用量不匹配，可以考虑升一档。</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>可以从基础版切换到旗舰版吗？</h3>
+          <p>可以。升级后新的额度与设备数量通常即时生效，剩余周期按比例折算。降级同样支持，但会在当前计费周期结束后生效，避免出现额度被提前收回的情况。具体折算规则以结算页面显示为准。</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>一个订阅能不能让全家一起用？</h3>
+          <p>取决于你选的档位。基础版的 3 台和旗舰版的 5 台适合个人或两人使用；如果家里有手机、平板、电脑、电视盒子同时在线，团队版的 20 台会更稳妥。团队版还支持按需定制路由，适合有固定网络结构的场景。</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>导入订阅后节点列表是空的怎么办？</h3>
+          <p>按顺序排查三步：确认订阅链接完整复制、没有首尾空格；在客户端中手动触发一次更新，而不是等待自动刷新；确认当前网络可以正常访问订阅地址。若三步之后仍然为空，请在工单中附上客户端名称与版本号。</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>订阅链接可以分享给朋友吗？</h3>
+          <p>不建议。订阅链接等同于账号凭据，转发后对方的设备会占用你的设备配额，也可能导致账号被判定为异常使用。如果确实需要多人使用，请选择团队版，而不是共用同一条链接。</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>套餐权益以后会不会调整？</h3>
+          <p>服务条款与套餐结构可能随运营情况变化。调整通常会在生效前通过官方渠道公布，已支付且仍在有效期内的周期一般不受影响。本页的对照表会随官方公布内容同步更新，建议在续费前重新核对一次。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="notice">
+    <div class="wrap">
+      <p class="sec-label">使用须知</p>
+      <h2 class="sec-title">购买前需要知道的三件事</h2>
+      <p class="sec-note">这一节不涉及功能，只说明几个容易被忽略的前提。</p>
+
+      <div class="read-list">
+        <article class="read-item">
+          <span class="idx">01</span>
+          <h3>本页不提供下载与支付入口</h3>
+          <p>页面内容为订阅结构与客户端导入方式的说明，所有安装包与结算流程均通过官方渠道完成。请勿从本页之外的第三方来源获取安装文件。</p>
+        </article>
+        <article class="read-item">
+          <span class="idx">02</span>
+          <h3>我们不列出未经验证的数据</h3>
+          <p>本页不展示带宽峰值、延迟数值、节点数量或用户评价，因为这些数据会随时间和地区变化，静态页面无法保证其准确。请以你自己实测的结果为准。</p>
+        </article>
+        <article class="read-item">
+          <span class="idx">03</span>
+          <h3>请遵守所在地的相关规定</h3>
+          <p>使用任何网络工具前，请确认你的使用方式符合所在地的法律法规与服务条款。账号与订阅链接请自行妥善保管，不要与他人共享。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>V2Tun · 订阅说明与客户端指引</span>
+    <span>价格与权益以官方公布为准 · 本页不构成购买建议</span>
+    <a href="#top">返回顶部</a>
+  </div>
+</footer><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
